@@ -1,0 +1,36 @@
+import java.util.*;
+class linearsearch
+{
+public static void main(String args[])
+{
+int num[]={23,45,1,2,8,19,-3,16,-11,28};
+int target=19;
+int ans=linear_search(num,target);
+System.out.println(ans+"");
+}
+//search in the array:return index if item found
+//otherwise if the item not found 
+static int linear_search(int a[],int target)
+{
+if(a.length==0){
+return -1;
+}
+
+//run afor loop
+for(int i=0;i<a.length;i++)
+{
+//check if every element equal to target
+int element=a[i];
+if(element==target)
+{
+return i;
+}}
+return -1;
+}}
+
+
+
+
+
+
+
